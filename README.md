@@ -23,6 +23,8 @@ I build production-grade AI systems and scalable backend services. With 4.5+ yea
 
 ## Selected work
 
+Most of my production work is maintained in private company repositories. The project summaries below are intentionally high-level to respect confidentiality.
+
 | Project | Focus |
 | --- | --- |
 | **Mystore Mitra** | Voice-enabled SME assistant built in collaboration with Google on Vertex AI. |
