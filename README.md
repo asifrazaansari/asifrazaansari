@@ -1,75 +1,45 @@
-<h1 align="center">Hi 👋, I'm Asif Raza</h1>
-<h3 align="center">Software Developer & GenAI Architect · Building intelligent agents, voice AI systems, and agentic workflows</h3>
+# Hi, I'm Asif Raza 👋
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=asifrazaansari&label=Profile%20views&color=0e75b6&style=flat" alt="asifrazaansari" />
-</p>
+**Software Developer & GenAI Architect**
 
----
+I build production-grade AI systems and scalable backend services. With 4+ years of software engineering experience, I focus on agentic AI, retrieval-augmented generation, real-time voice AI and distributed backend systems.
 
-### 🧠 What I work on
+[LinkedIn](https://www.linkedin.com/in/asifrazaansari/) · [Email](mailto:razaasif58574@gmail.com)
 
-- 🤖 **Multi-agent orchestration** with LangGraph & LangChain — stateful agent graphs, supervisor patterns, human-in-the-loop flows
-- 🎙️ **Voice AI** — end-to-end STT/TTS pipelines for real-time SME assistants (built *Mystore Mitra* in collaboration with Google on Vertex AI)
-- 🔍 **RAG pipelines** — vector search, dynamic facet filtering, MongoDB Atlas + Vertex AI embeddings
-- 🛒 **E-commerce agents** — embeddable site agents for merchants with ONDC/UCP protocol integrations
-- 🔌 **MCP/A2A protocol** implementations in Node.js
-- 🧩 **Agent observability** — custom LangChain `BaseCallbackHandler` tracing LLM calls, tool invocations, token usage & cost per run
+## Career highlights
 
----
+- **80% reduction in API load** through edge caching and distributed processing.
+- Experience building production multi-agent workflows and real-time multilingual conversational systems.
+- **3rd place internationally** in the Dassault Systèmes Take Climate Action challenge (350+ students, 25 countries).
 
-### 🛠️ Tech Stack
+## Core expertise
 
-**AI / GenAI**
+- **Agentic AI:** Multi-agent orchestration with LangGraph and LangChain, tool calling and human-in-the-loop workflows.
+- **RAG & semantic search:** Embeddings, vector search, retrieval quality and contextual grounding.
+- **Voice AI:** Real-time speech-to-text and text-to-speech, multilingual conversational agents and IVR.
+- **Agent protocols:** MCP, A2A, UCP and ONDC integrations.
+- **Backend engineering:** Distributed services, caching, asynchronous processing and performance optimization.
+- **LLM observability:** Tracing, token usage, tool invocation and cost monitoring.
 
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![Vertex AI](https://img.shields.io/badge/Vertex%20AI-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic%20Claude-D97706?style=flat)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+## Selected work
 
-**Backend & Infra**
+| Project | Focus |
+| --- | --- |
+| **Mystore Mitra** | Voice-enabled SME assistant built in collaboration with Google on Vertex AI. |
+| **Merchant Site Agents** | Embeddable AI agents for e-commerce merchants. |
+| **Agent Observability System** | LLM and tool-call tracing with token and cost monitoring. |
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+## Technical stack
 
-**Data**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+| Area | Technologies |
+| --- | --- |
+| AI & orchestration | LangGraph, LangChain, Google ADK, Vertex AI, OpenAI, Anthropic, n8n |
+| Protocols | MCP, A2A, UCP, ONDC |
+| Languages & backend | TypeScript, JavaScript, Node.js, Python, Express, FastAPI |
+| Data & retrieval | MongoDB Atlas, Redis, vector search, embeddings |
+| Infrastructure | GCP, Cloudflare, Docker, AWS S3 |
+| Frontend | React, Next.js |
 
 ---
 
-### 🚀 Notable Projects
-
-| Project | Description |
-|---|---|
-| **Mystore Mitra** | Voice-enabled SME assistant built with Google on Vertex AI — helping merchants manage their store via natural language |
-| **Merchant Site Agents** | Embeddable AI agents for e-commerce merchants with ONDC/UCP protocol integrations |
-| **Agent Observability System** | Two-collection MongoDB schema (runs + steps) tracking LLM calls, tool invocations, token usage & cost using LangChain's BaseCallbackHandler |
-
----
-
-### 🤝 Connect with me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/asifrazaansari/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" />
-  </a>
-  <a href="https://www.github.com/asifrazaansari" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" width="32" height="32" />
-  </a>
-</p>
-
-- 💬 Ask me about **LangGraph, multi-agent systems, RAG, Voice AI, MCP/A2A protocols, Node.js, MongoDB**
-- ✉️ Reach me at [razaasif58574@gmail.com](mailto:razaasif58574@gmail.com)
-- 🤝 Open to **collaborating on AI agent projects, agentic workflows, and voice AI systems**
+Open to collaborating on practical AI agents, scalable backend systems and real-time voice applications.
