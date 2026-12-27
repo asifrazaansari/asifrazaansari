@@ -27,6 +27,7 @@ I build production-grade AI systems and scalable backend services. With 4.5+ yea
 | --- | --- |
 | **Mystore Mitra** | Voice-enabled SME assistant built in collaboration with Google on Vertex AI. |
 | **AI Theme Designer** | AI-powered storefront design and customization from natural-language prompts. |
+| **Voice AI & IVR** | Real-time multilingual conversational voice agents with tool calling and automated workflows. |
 | **Merchant Site Agents** | Embeddable AI agents for e-commerce merchants. |
 | **Agent Observability System** | LLM and tool-call tracing with token and cost monitoring. |
 
