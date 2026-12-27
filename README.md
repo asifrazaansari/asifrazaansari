@@ -2,7 +2,7 @@
 
 **Software Developer & GenAI Architect**
 
-I build production-grade AI systems and scalable backend services. With 4+ years of software engineering experience, I focus on agentic AI, retrieval-augmented generation, real-time voice AI and distributed backend systems.
+I build production-grade AI systems and scalable backend services. With 4.5+ years of software engineering experience, I focus on agentic AI, retrieval-augmented generation, real-time voice AI and distributed backend systems.
 
 [LinkedIn](https://www.linkedin.com/in/asifrazaansari/) · [Email](mailto:razaasif58574@gmail.com)
 
@@ -26,6 +26,7 @@ I build production-grade AI systems and scalable backend services. With 4+ years
 | Project | Focus |
 | --- | --- |
 | **Mystore Mitra** | Voice-enabled SME assistant built in collaboration with Google on Vertex AI. |
+| **AI Theme Designer** | AI-powered storefront design and customization from natural-language prompts. |
 | **Merchant Site Agents** | Embeddable AI agents for e-commerce merchants. |
 | **Agent Observability System** | LLM and tool-call tracing with token and cost monitoring. |
 
